@@ -1,6 +1,6 @@
 # Snake (Ilon) o'yini — Operatsion tizimlar 4-topshiriq
 
-- **F.I.Sh:** Familiya Ism
+- **F.I.Sh:** Baxtiyarov Ixtiyar
 - **Guruh:** SRM002-2
 - **Mavzu:** Erkin mavzu — C tilida terminal o'yini (Snake), ko'p oqimli (multithreading)
 
